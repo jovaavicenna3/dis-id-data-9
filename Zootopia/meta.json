@@ -1,0 +1,46 @@
+{
+  "title": "Zootopia",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Zootopia.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1667,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 2295,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt2948356",
+  "createdAt": "2026-12-19T11:15:00Z",
+  "imdbId": "tt2948356",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
